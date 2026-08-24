@@ -6,8 +6,7 @@ def count_words(text: str) -> int:
 
 
 def longest_word(text: str) -> str:
-    words = text.split()
-    return max(words, key=len) if words else ""
+    return max(text.split(), key=len)
 
 
 def char_frequency(text: str) -> dict[str, int]:
